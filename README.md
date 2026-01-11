@@ -1,16 +1,56 @@
-## Hi there 👋
+# Hi there, I'm Diogo Fragoso 👋
 
-<!--
-**zgb2mhdh6n-lang/zgb2mhdh6n-lang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 IT Operations Specialist | Infrastructure & Automation
 
-Here are some ideas to get you started:
+I'm an IT Operations professional with 4+ years of experience managing critical banking infrastructure. Passionate about automation, monitoring, and building reliable systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔧 Technologies & Tools
+
+**Languages & Scripting:**
+- Python (Automation, Data Processing)
+- Bash/Shell Scripting
+- SQL (PostgreSQL)
+
+**Infrastructure & Monitoring:**
+- Zabbix, Grafana, DataDog, Elastic Stack
+- Linux (Ubuntu, CentOS, RHEL)
+- Windows Server (Active Directory)
+- Docker, Kubernetes, Rancher
+
+**Networking & Security:**
+- Network Administration (Switches, Routers)
+- Wazuh SIEM
+- TCP/IP, VLANs, DNS, DHCP
+
+**Databases:**
+- PostgreSQL (Administration, Performance Tuning)
+- Database Optimization & Migration
+
+### 💼 Current Role
+IT Operations Specialist at Banco Senff
+- Managing 70+ production servers supporting $40M+ daily transactions
+- Reduced incident volume by 66% through proactive monitoring
+- Developed Python automation reducing manual tasks by 80%
+
+### 🌱 Currently Learning
+- Cloud Technologies (AWS, Azure)
+- Advanced Kubernetes orchestration
+- Machine Learning for IT Operations (AIOps)
+
+### 🎯 Open to Opportunities
+I'm actively seeking opportunities in Canada (Calgary, Toronto, Vancouver) and open to remote positions with Canadian tech companies. Interested in roles involving:
+- DevOps Engineering
+- Site Reliability Engineering (SRE)
+- Infrastructure Automation
+- Database Administration
+
+### 📫 How to reach me
+- LinkedIn: [Diogo Alves Fragoso](https://linkedin.com/in/diogo-alves-fragoso)
+- Email: fragoso_diogo@outlook.com
+
+### ⚡ Fun fact
+Multi-instrumentalist (guitar, bass) and sports enthusiast. Always excited about travel and experiencing new cultures! 🎸⚽🏀
+
+---
+
+💡 *"Automating the boring stuff so humans can focus on what matters."*
